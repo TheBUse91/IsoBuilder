@@ -36,6 +36,8 @@ IsoBuilder permet de rassembler des **fichiers** et des **dossiers** dans une im
 
 ## Aperçu de l'interface
 
+![Aperçu d'IsoBuilder après la création d'une image ISO](docs/images/apercu-creation.png)
+
 L'application se présente en une seule fenêtre :
 
 1. Une **liste** des fichiers et dossiers à inclure, alimentée par les boutons *Ajouter des fichiers…* et *Ajouter un dossier…*.
@@ -140,6 +142,23 @@ IsoBuilder/
 
 - 📘 [**Guide utilisateur**](docs/GUIDE-UTILISATEUR.md) — comment installer et utiliser l'application, pas à pas, sans prérequis technique.
 - 🛠️ [**Architecture & conception**](docs/ARCHITECTURE.md) — comment l'application a été construite, les choix techniques et les problèmes résolus.
+
+## À propos
+
+IsoBuilder est un utilitaire open-source né d'un besoin simple : rassembler des fichiers et des dossiers dans une image ISO sous Windows 11, **sans installer d'outil tiers** ni disposer de droits administrateur.
+
+Il est entièrement écrit en **PowerShell** et s'appuie sur l'API COM **IMAPI2** native de Windows pour la construction de l'image, et sur **Windows Forms** pour l'interface graphique. L'exécutable est produit avec **PS2EXE**.
+
+| | |
+|---|---|
+| **Auteur** | [TheBUse91](https://github.com/TheBUse91) |
+| **Langage** | PowerShell (Windows PowerShell 5.1+) |
+| **Plateforme** | Windows 10 / 11 |
+| **Dépendances** | Aucune (composants natifs de Windows) |
+| **Licence** | MIT |
+| **Version** | 1.0.0 |
+
+La genèse technique du projet — choix d'architecture et problèmes résolus — est détaillée dans [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ## Licence
 
