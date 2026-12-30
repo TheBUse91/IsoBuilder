@@ -1,0 +1,11 @@
+# Exécutable généré (distribué via GitHub Releases, pas committé)
+New-IsoGui.exe
+*.exe
+
+# Sorties / artefacts de build
+*.iso
+New-IsoFile.log
+
+# Fichiers temporaires Windows
+Thumbs.db
+desktop.ini
